@@ -1,0 +1,17 @@
+## Jupyter notebook setup
+
+[decent overview](https://towardsdatascience.com/how-to-set-up-anaconda-and-jupyter-notebook-the-right-way-de3b7623ea4a)
+
+### Create a jupyter host conda environment
+
+```bash
+conda install -c conda-forge notebook
+conda install -c conda-forge nb_conda_kernels
+conda install -c conda-forge jupyter_contrib_nbextensions
+```
+
+### Add jupyter support for other environments
+
+```bash
+conda create -n tf-1.15 tensorflow-gpu==1.15 pip ipykernel
+```
