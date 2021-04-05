@@ -1,7 +1,7 @@
 ## Conda Environments
 
 ```bash
-conda create -n py36 python=3.6 anaconda
+conda create -n py36 python=3.6 anaconda pip ipykernel
 ```
 
 ## Jupyter notebook setup
