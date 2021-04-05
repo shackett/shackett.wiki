@@ -1,3 +1,9 @@
+## Conda Environments
+
+```bash
+conda create -n py36 python=3.6 anaconda
+```
+
 ## Jupyter notebook setup
 
 [decent overview](https://towardsdatascience.com/how-to-set-up-anaconda-and-jupyter-notebook-the-right-way-de3b7623ea4a)
