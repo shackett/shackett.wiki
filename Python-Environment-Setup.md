@@ -11,6 +11,8 @@ conda create -n py36 python=3.6 anaconda pip ipykernel
 ### Create a jupyter host conda environment
 
 ```bash
+conda create -n notebook python=3.7
+conda activate notebook
 conda install -c conda-forge notebook
 conda install -c conda-forge nb_conda_kernels
 conda install -c conda-forge jupyter_contrib_nbextensions
