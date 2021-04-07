@@ -10,6 +10,7 @@ fi
 
 # User specific aliases and functions
 
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 PATH=/opt/Python/3.7.7/bin:$PATH/usr/lib:$HOME/.local/bin:$HOME/bin$PATH
 
 # The next line updates PATH for the Google Cloud SDK.
