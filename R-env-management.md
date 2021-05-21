@@ -6,6 +6,12 @@
 
 ### Reinstall Rstudio Server
 
+Uninstall Rstudio-server:
+
+```bash
+sudo apt-get remove --purge rstudio-server
+```
+
 Install Rstudio-server:
 - https://www.rstudio.com/products/rstudio/download-server/debian-ubuntu/
 
