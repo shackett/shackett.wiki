@@ -21,6 +21,7 @@ Delete user settings
 
 #.libPaths("/home/sean/R/x86_64-pc-linux-gnu-library/4.1")
 
+```r
 if (Sys.info()[["nodename"]] == "rstudio-cb2") {
   # 20.04
   cran_repo <- "https://packagemanager.rstudio.com/all/__linux__/focal/latest"
@@ -32,3 +33,5 @@ options(repos = c(
   CALICO = "XXXXXX",
   CRAN = cran_repo
 ))  
+
+```
